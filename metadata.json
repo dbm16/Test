@@ -1,0 +1,5 @@
+{
+  "name": "Yeda Spark (Knowledge Spark)",
+  "description": "A smart Hebrew knowledge generator that creates instant summaries, fun facts, and quizzes on any topic using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
